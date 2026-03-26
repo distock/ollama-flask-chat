@@ -1,0 +1,17 @@
+### send chat request history enable
+POST {{host}}/api/
+Content-Type: application/json
+
+{
+  "message": "Hi, my name is Didier",
+  "use_history": true
+}
+
+### send chat request history disabled
+POST {{host}}/api/
+Content-Type: application/json
+
+{
+  "message": "Can you remember my name?",
+  "use_history": false
+}
